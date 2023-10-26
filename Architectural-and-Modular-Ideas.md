@@ -6,4 +6,16 @@ From a technology standpoint, this means creating something common across differ
 
 # Modular Components
 
-Notes: eg tax filing agent, marketing agent, etc
+* Infrastructure
+** Application hosting
+** Storage Layer
+** Email integration
+
+* Governance
+** Company knowledge base (Products, Vaalues, Protocols)
+** Audit Logging
+
+
+* Agents
+** Marketing agent
+** Tax filing agent
