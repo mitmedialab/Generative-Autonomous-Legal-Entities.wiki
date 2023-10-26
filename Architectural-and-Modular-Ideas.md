@@ -7,15 +7,15 @@ From a technology standpoint, this means creating something common across differ
 # Modular Components
 
 * Infrastructure
-** Application hosting
-** Storage Layer
-** Email integration
+    * Application hosting
+    * Storage Layer
+    * Email integration
 
 * Governance
-** Company knowledge base (Products, Vaalues, Protocols)
-** Audit Logging
+    * Company knowledge base (Products, Vaalues, Protocols)
+    * Audit Logging
 
 
 * Agents
-** Marketing agent
-** Tax filing agent
+    * Marketing agent
+    * Tax filing agent
